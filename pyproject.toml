@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-keyword-extractor"
+version = "0.1.0"
+description = "A modular research paper keyword extraction pipeline for PDF documents."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Research Keyword Extractor Contributors" }
+]
+license = { text = "MIT" }
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing :: Linguistic"
+]
+dependencies = [
+  "PyYAML>=6.0"
+]
+
+[project.optional-dependencies]
+full = [
+  "pymupdf>=1.24.0",
+  "pdfplumber>=0.11.0",
+  "pdfminer.six>=20231228",
+  "pypdf>=4.0.0",
+  "keybert>=0.8.5",
+  "sentence-transformers>=3.0.0",
+  "yake>=0.4.8",
+  "spacy>=3.7.0",
+  "ftfy>=6.2.0",
+  "pytesseract>=0.3.10",
+  "Pillow>=10.0.0"
+]
+dev = [
+  "pytest>=8.0.0"
+]
+
+[project.scripts]
+research-keyword-extractor = "research_keyword_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
