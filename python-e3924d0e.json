@@ -1,0 +1,18 @@
+{
+  "filename": "python.pdf",
+  "path": "C:\\Users\\aarya\\Downloads\\pdfs\\python.pdf",
+  "title": null,
+  "abstract": null,
+  "keywords": [],
+  "processing_time_seconds": 0.463,
+  "text_extraction": {
+    "method": null,
+    "quality_score": null,
+    "ocr_used": false
+  },
+  "warnings": [],
+  "errors": [
+    "Extracted text is too short (0 characters)."
+  ],
+  "success": false
+}

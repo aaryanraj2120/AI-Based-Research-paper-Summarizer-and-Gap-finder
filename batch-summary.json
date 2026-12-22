@@ -1,0 +1,185 @@
+{
+  "input_path": "C:\\Users\\aarya\\Downloads\\pdfs",
+  "output_dir": "C:\\Users\\aarya\\Downloads\\New folder (3)\\keyword extraction from research paper\\outputs",
+  "total_documents": 2,
+  "successful_documents": 1,
+  "failed_documents": 1,
+  "results": [
+    {
+      "filename": "python.pdf",
+      "path": "C:\\Users\\aarya\\Downloads\\pdfs\\python.pdf",
+      "title": null,
+      "abstract": null,
+      "keywords": [],
+      "processing_time_seconds": 0.463,
+      "text_extraction": {
+        "method": null,
+        "quality_score": null,
+        "ocr_used": false
+      },
+      "warnings": [],
+      "errors": [
+        "Extracted text is too short (0 characters)."
+      ],
+      "success": false
+    },
+    {
+      "filename": "RESUME.pdf",
+      "path": "C:\\Users\\aarya\\Downloads\\pdfs\\RESUME.pdf",
+      "title": "• Spring Boot Food Delivery Platform Full-stack platform with Google Sign-In authentication and AI-powered chatbot. Developed seller dashboards with analytics",
+      "abstract": null,
+      "keywords": [
+        {
+          "term": "Cloud Technologies",
+          "score": 1.0,
+          "sources": [
+            "keybert",
+            "ngram",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Global Project",
+          "score": 0.987188,
+          "sources": [
+            "keybert",
+            "ngram",
+            "noun_chunk"
+          ]
+        },
+        {
+          "term": "Computer Science",
+          "score": 0.980415,
+          "sources": [
+            "named_entity",
+            "ngram",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Microsoft Azure",
+          "score": 0.908094,
+          "sources": [
+            "named_entity",
+            "ngram",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Microsoft Azure Fundamentals",
+          "score": 0.880391,
+          "sources": [
+            "acronym_expansion",
+            "yake"
+          ]
+        },
+        {
+          "term": "Analytics",
+          "score": 0.879355,
+          "sources": [
+            "keybert",
+            "ngram",
+            "noun_chunk"
+          ]
+        },
+        {
+          "term": "Impactful Technology Outcomes",
+          "score": 0.847432,
+          "sources": [
+            "keybert",
+            "ngram",
+            "noun_chunk"
+          ]
+        },
+        {
+          "term": "Allied International School",
+          "score": 0.832608,
+          "sources": [
+            "named_entity",
+            "ngram",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Spring Boot",
+          "score": 0.830006,
+          "sources": [
+            "named_entity",
+            "ngram",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Collaborative Solutions",
+          "score": 0.829098,
+          "sources": [
+            "keybert",
+            "ngram",
+            "noun_chunk"
+          ]
+        },
+        {
+          "term": "Computer Networks",
+          "score": 0.794695,
+          "sources": [
+            "named_entity",
+            "ngram",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Development Cloud",
+          "score": 0.777726,
+          "sources": [
+            "keybert",
+            "ngram"
+          ]
+        },
+        {
+          "term": "Event Management System Django",
+          "score": 0.777308,
+          "sources": [
+            "named_entity",
+            "noun_chunk",
+            "yake"
+          ]
+        },
+        {
+          "term": "Dashboards",
+          "score": 0.754913,
+          "sources": [
+            "keybert",
+            "ngram",
+            "noun_chunk"
+          ]
+        },
+        {
+          "term": "AZ-900",
+          "score": 0.72,
+          "sources": [
+            "acronym",
+            "ngram",
+            "noun_chunk"
+          ]
+        }
+      ],
+      "processing_time_seconds": 107.78,
+      "text_extraction": {
+        "method": "pymupdf",
+        "quality_score": 0.991304,
+        "ocr_used": false
+      },
+      "warnings": [
+        "abstract was not confidently detected"
+      ],
+      "errors": [],
+      "success": true
+    }
+  ]
+}

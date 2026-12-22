@@ -1,0 +1,140 @@
+{
+  "filename": "Web_3_0_in_Web_Development.pdf",
+  "path": "C:\\Users\\MEGHASHYAM\\Downloads\\pdfs\\Web_3_0_in_Web_Development.pdf",
+  "title": "Web 3.0 in Web Development",
+  "abstract": "The Web 3.0 has revolutionized the Internet in the last years and its benefits are still being studied. The way that websites are being developed is also changing because of this Web evolution, giving to Web developers new technologies where computers can better understand and give meaning to content. This chapter presents an overview of technologies considered to be included on the Web 3.0 concept. The main objective of the chapter is to introduce a conceptual framework of Web 3.0, or Semantic Web, technologies that can be used for developing a website. This review of literature introduces the evolution of each of the technologies mentioned, as well as their functions. Some examples and opportunities for use are also presented. The chapter offers a current state-of-the-art and an opportunity for future relevant research in the Web development area",
+  "keywords": [
+    {
+      "term": "Developing Website",
+      "score": 0.777726,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Developers New Technologies",
+      "score": 0.596152,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Introduce Conceptual Framework",
+      "score": 0.547652,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Technologies",
+      "score": 0.478599,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Technologies Considered",
+      "score": 0.474077,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Framework",
+      "score": 0.456842,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Conceptual",
+      "score": 0.435066,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Websites",
+      "score": 0.413233,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Technologies Mentioned",
+      "score": 0.401601,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Literature Introduces",
+      "score": 0.388734,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Development Area",
+      "score": 0.381695,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Development",
+      "score": 0.381617,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Content",
+      "score": 0.376888,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Developing",
+      "score": 0.375348,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Overview",
+      "score": 0.36512,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    }
+  ],
+  "processing_time_seconds": 0.991,
+  "text_extraction": {
+    "method": "pdfminer",
+    "quality_score": 0.997368,
+    "ocr_used": false
+  },
+  "warnings": [
+    "spaCy is not installed; linguistic candidates skipped",
+    "yake failed: YAKE is not installed."
+  ],
+  "errors": [],
+  "success": true
+}

@@ -1,0 +1,129 @@
+{
+  "filename": "20241-92-101.pdf",
+  "path": "C:\\Users\\MEGHASHYAM\\Downloads\\pdfs\\20241-92-101.pdf",
+  "title": "STUDYING ANDD INVESTIGATION OF THE CCHANGE",
+  "abstract": "The fast track toward the improvement of Web is instituted to be as an out and out wonder in the present sociiety with fused utilization of current creative innovation and rethinking the method foor arranging, imparting and working togetheer with person, which in wording lead uus to blend of terrific victories and disapp ointments. The motivation behind this papper is to comprehend and conceptualize the ddevelopment of Web from the scratch to tthe up and coming patterns in the field of W eb Technology. The World Wide Web aas the biggest data build has had much proogress since its approach. This paper givees a foundation of the development of the weeb from web 1.0 to web 4.0. Web 1.0 as a snare of data associations, Web 2.0 as a trapp of individuals associations, Web 3.0 as a trap of learning associations and web 44.0 as a trap of knowledge associations are port rayed as four ages of the web in the paper. Additionally, in this work, we inquire about the advancement of thingss to come of the (Web 5.0 and Web 6.0). LLikewise, we present the present status and wworries about the Web as a data source and ccorrespondence channel",
+  "keywords": [
+    {
+      "term": "Knowledge Associations",
+      "score": 0.857726,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Data Associations",
+      "score": 0.751388,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "Even with An FMRIV. Instead",
+      "score": 0.74,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Web 2.0apps",
+      "score": 0.71,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Learning Associations",
+      "score": 0.705038,
+      "sources": [
+        "keybert",
+        "ngram"
+      ]
+    },
+    {
+      "term": "World Wide Web",
+      "score": 0.69,
+      "sources": [
+        "author_keyword",
+        "ngram"
+      ]
+    },
+    {
+      "term": "According to Reseearchers",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Comprehending Its Addvantages",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Atteention Moved to Security",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Clear Swift",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Maturity of Artificial Intelligence",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Verifiable CCredentials",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Like Smmart Telephones",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Type Script",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    },
+    {
+      "term": "Djaango (Python) and More",
+      "score": 0.69,
+      "sources": [
+        "author_keyword"
+      ]
+    }
+  ],
+  "processing_time_seconds": 38.944,
+  "text_extraction": {
+    "method": "pymupdf",
+    "quality_score": 0.934706,
+    "ocr_used": false
+  },
+  "warnings": [
+    "spaCy is not installed; linguistic candidates skipped",
+    "yake failed: YAKE is not installed."
+  ],
+  "errors": [],
+  "success": true
+}
