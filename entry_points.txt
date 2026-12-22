@@ -1,0 +1,2 @@
+[console_scripts]
+research-keyword-extractor = research_keyword_extractor.cli:main
